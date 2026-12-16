@@ -6,7 +6,7 @@
 
 Aplicación de escritorio para personalizar alertas y animaciones de TikTok LIVE Studio.
 
-**Windows 10/11 x64 · Instalación prevista · Gratuito**
+**Windows 10/11 x64 · Versión optimizada · Instalador · Gratuito**
 
 [Versiones oficiales](https://github.com/Destruct0rx/TikLiveTools-Releases/releases) · [Web oficial](https://tiklivetools.ultimares.store/)
 
@@ -16,7 +16,7 @@ Aplicación de escritorio para personalizar alertas y animaciones de TikTok LIVE
 
 ## Descargas
 
-TikLiveTools está en desarrollo. La distribución prevista es un **instalador para Windows x64**. Consulta las versiones estables y sus requisitos en [Releases](https://github.com/Destruct0rx/TikLiveTools-Releases/releases). Si no hay una versión estable con instalador adjunto, todavía no hay una descarga pública estable.
+La nueva versión de TikLiveTools está orientada a una experiencia más fluida y organizada. Su distribución será mediante un **instalador para Windows x64**, que facilitará la instalación y las futuras actualizaciones. Consulta las versiones estables y sus requisitos en [Releases](https://github.com/Destruct0rx/TikLiveTools-Releases/releases). Si no hay una versión estable con instalador adjunto, todavía no hay una descarga pública estable.
 
 Los archivos automáticos **Source code** de GitHub no son el instalador. Descarga únicamente los archivos identificados en las notas oficiales.
 
