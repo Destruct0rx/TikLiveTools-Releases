@@ -4,160 +4,64 @@
 
 **Tu LIVE. Tus alertas. Tu estilo.**
 
-Personaliza alertas, animaciones y recursos multimedia para TikTok LIVE Studio.
+Aplicación de escritorio para personalizar alertas y animaciones de TikTok LIVE Studio.
 
-**Windows 10/11 x64 · Portable · Gratuito · Sin inicio de sesión**
+**Windows 10/11 x64 · Instalación prevista · Gratuito**
 
-<a href="https://github.com/Destruct0rx/TikLiveTools-Releases/releases"><img src="assets/action-download.svg" alt="Consultar versiones y descargas oficiales" width="218" height="42"></a>
-<a href="https://tiklivetools.ultimares.store/"><img src="assets/action-website.svg" alt="Abrir web oficial y documentación" width="186" height="42"></a>
+[Versiones oficiales](https://github.com/Destruct0rx/TikLiveTools-Releases/releases) · [Web oficial](https://tiklivetools.ultimares.store/)
 
-[Descargas](#descargas) · [Funciones](#funciones) · [Primeros pasos](#primeros-pasos) · [Ayuda](#ayuda)
+[Funciones](#funciones) · [Primeros pasos](#primeros-pasos) · [Actualizaciones](#actualizaciones) · [Ayuda](#ayuda)
 
 </div>
-
----
 
 ## Descargas
 
-**Estado del proyecto: en desarrollo.** Si todavía no existe una publicación estable con un ZIP portable adjunto, la descarga estable aún no está disponible. Las notas de cada versión identificarán sus funciones verificadas y limitaciones.
+TikLiveTools está en desarrollo. La distribución prevista es un **instalador para Windows x64**. Consulta las versiones estables y sus requisitos en [Releases](https://github.com/Destruct0rx/TikLiveTools-Releases/releases). Si no hay una versión estable con instalador adjunto, todavía no hay una descarga pública estable.
 
-| Plataforma | Distribución |
-| :--- | :--- |
-| Windows 10/11 de 64 bits | ZIP portable, sin instalador |
-
-[**Consultar versiones oficiales →**](https://github.com/Destruct0rx/TikLiveTools-Releases/releases)
-
-Busca un archivo adjunto con el formato `TikLiveTools-Portable-vX.Y.Z-win-x64.zip`. Es un ejemplo de nombre, no una versión disponible. No confundas el portable con los archivos automáticos **Source code (zip)** o **Source code (tar.gz)** ni una versión preliminar con una estable.
+Los archivos automáticos **Source code** de GitHub no son el instalador. Descarga únicamente los archivos identificados en las notas oficiales.
 
 ## Funciones
 
-TikLiveTools está diseñado para convertir eventos compatibles de TikTok LIVE en alertas personalizadas, sin exigir OBS, una suscripción o una cuenta de TikLiveTools. Cada creador puede elegir su propia identidad visual.
+| Área | Qué permite hacer |
+| --- | --- |
+| **Inicio** | Conectar un LIVE público por usuario, consultar la actividad recibida y copiar el enlace del overlay. |
+| **Alertas** | Personalizar regalos y stickers disponibles con visuales, audio, texto y voz. Configurar regalos individuales o grupos por monedas. |
+| **Animaciones** | Preparar escenas para seguidores, moderadores, suscriptores, Super Fan y sus combinaciones. |
+| **Editor** | Ajustar posición, tamaño, encuadre y fragmentos de medios en el lienzo y la línea de tiempo. |
+| **Biblioteca** | Importar y reutilizar imágenes, GIF, videos y audio. |
+| **Simulador** | Probar alertas, animaciones y lectura de comentarios de forma privada. |
+| **Overlay** | Compartir una composición vertical 9:16 mediante un enlace local para LIVE Studio. |
+| **Voz** | Elegir y probar voces en español para lectura local de comentarios. |
+| **Ajustes** | Gestionar conexión, overlay, voz, catálogo, respaldos y actualizaciones. |
 
-### Cinco áreas de trabajo
-
-| Área | Función prevista |
-| :--- | :--- |
-| **Inicio** | Estado de conexión, actividad y resumen de la sesión. |
-| **Alertas** | Regalos, monedas, rachas, stickers y demás eventos compatibles. |
-| **Animaciones** | Recursos para eventos de comunidad y combinaciones de roles. |
-| **Simulador** | Pruebas de eventos y alertas antes de transmitir. |
-| **Ajustes** | Conexión mediante @usuario, overlay y diagnóstico. |
-
-### Personalización y recursos
-
-| Herramienta | Funcionamiento previsto |
-| :--- | :--- |
-| Biblioteca de regalos | Búsqueda, imágenes, favoritos y reglas individuales o por valor en monedas. |
-| Comunidad | Seguidores, moderadores, suscriptores y Super Fans. |
-| Biblioteca multimedia | Organizar GIF, imágenes, videos y audio propios. |
-| Estudio 9:16 | Composición por capas, texto dinámico, posiciones, escalado y zonas seguras. |
-| Sonido y video | Audio independiente, reproducción de GIF o video y TTS sujeto a compatibilidad. |
-| Overlay | Ventana dedicada capturable desde TikTok LIVE Studio. |
-
-<details>
-<summary><strong>Ver los ocho eventos de animaciones</strong></summary>
-
-| Evento | Regla prevista |
-| :--- | :--- |
-| Follow | Nuevo seguidor. |
-| Moderador | Rol de moderador. |
-| Suscriptor | Rol de suscriptor. |
-| Super Fan | Rol Super Fan. |
-| Mod + Sub | Combinación de moderador y suscriptor. |
-| Mod + Super Fan | Combinación de moderador y Super Fan. |
-| Sub + Super Fan | Combinación de suscriptor y Super Fan. |
-| Triple VIP | Los tres roles combinados. |
-
-Cada combinación tendrá su propia asignación, evitando duplicar alertas. La recepción efectiva de eventos y roles depende de los datos disponibles en el conector y de la versión publicada.
-
-</details>
-
-### Cómo funciona
-
-```mermaid
-flowchart TD
-    A["TikTok LIVE · @usuario"] --> B["Motor de eventos"]
-    S["Simulador local"] --> B
-    B --> C["Reglas y recursos personalizados"]
-    C --> D["Ventana overlay"]
-    D --> E["TikTok LIVE Studio"]
-```
-
-Flujo previsto del programa. La página oficial informa y distribuye; la ejecución y configuración corresponden al programa de escritorio.
+Los eventos, roles y stickers dependen de los datos que entregue TikTok. La conexión por usuario utiliza un protocolo no oficial y puede verse afectada por cambios de TikTok. Vincular la identidad de la cuenta es opcional y depende de su configuración.
 
 ## Primeros pasos
 
-1. **Descarga y extrae.** Selecciona una publicación estable, revisa los requisitos y extrae todo el ZIP en una carpeta local con permisos de escritura.
-2. **Ejecuta.** Abre el programa siguiendo las instrucciones de esa versión.
-3. **Conecta tu LIVE.** Introduce tu nombre de usuario, por ejemplo `@tuusuario`, y establece la conexión cuando tu transmisión esté activa. Comprueba el estado de conexión.
-4. **Personaliza.** Asigna recursos, sonidos y reglas a los eventos disponibles.
-5. **Prueba.** Utiliza el simulador antes de emitir las alertas.
-6. **Transmite.** Abre el overlay y captura su ventana en TikTok LIVE Studio.
+1. Instala la versión oficial cuando esté disponible y abre TikLiveTools.
+2. Configura alertas o animaciones y guarda los cambios.
+3. Usa el Simulador para comprobar la reproducción privada.
+4. En **Ajustes → Overlay**, copia el enlace local y añádelo como fuente de navegador en LIVE Studio. Ajusta la fuente al lienzo vertical de 1080 × 1920.
+5. Mantén TikLiveTools abierto y comprueba imagen y audio en la vista previa de Studio antes de emitir.
+6. En Inicio, escribe el usuario de un LIVE activo y conecta para recibir los eventos disponibles.
 
-No necesitas entregar tu contraseña, registrar una cuenta ni autorizar OAuth. La conexión por nombre de usuario no proporciona acceso administrativo a tu cuenta de TikTok. Se requiere Internet para recibir eventos.
+La simulación privada permanece en TikLiveTools. La fuente local de Studio debe configurarse por separado en el mismo equipo.
 
-[**Consultar documentación completa →**](https://tiklivetools.ultimares.store/)
+## Actualizaciones
 
-## Actualizaciones e integridad
+En **Ajustes → General y respaldo** puedes buscar actualizaciones y decidir cuándo descargarlas e instalarlas. El cliente verifica la firma del manifiesto y la integridad del instalador. La disponibilidad depende de que exista una versión estable publicada en este repositorio.
 
-Cada publicación estable deberá identificar los cambios, requisitos, limitaciones y el archivo portable correspondiente. Respalda tus configuraciones y recursos personales antes de actualizar y sigue las instrucciones de migración de la publicación.
-
-<details>
-<summary><strong>Verificar el SHA-256 en Windows</strong></summary>
-
-Si la publicación proporciona un SHA-256, abre PowerShell en la carpeta del archivo descargado:
-
-```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath ".\TikLiveTools-Portable-vX.Y.Z-win-x64.zip"
-```
-
-Sustituye el nombre de ejemplo por el archivo real y compara el resultado con el hash publicado. Si no coincide, no ejecutes el contenido. El hash comprueba integridad respecto de un valor de referencia; no sustituye una firma digital.
-
-</details>
+Los respaldos permiten conservar reglas y medios del perfil. Exporta uno antes de cambios importantes.
 
 ## Ayuda
 
-<details>
-<summary><strong>No encuentro una descarga estable</strong></summary>
+- **No conecta** — Comprueba el usuario, la conexión a Internet y que el LIVE esté activo.
+- **No aparece el overlay** — Comprueba que TikLiveTools esté abierto y que Studio use el enlace local completo del mismo equipo.
+- **No se escucha** — Revisa el volumen y la salida de audio de la fuente en la vista previa de Studio. La voz de lectura local se reproduce en TikLiveTools.
+- **Informar un error** — Indica la versión, Windows y los pasos para reproducirlo. Evita compartir contraseñas, cookies o tokens.
 
-Consulta [Releases](https://github.com/Destruct0rx/TikLiveTools-Releases/releases). Si todavía no hay una publicación estable con el ZIP portable adjunto, aún no existe una descarga estable disponible.
-
-</details>
-
-<details>
-<summary><strong>No conecta o no recibe eventos</strong></summary>
-
-Comprueba el @usuario, Internet, el estado de tu LIVE y la compatibilidad de los eventos con tu versión. Revisa el diagnóstico del programa.
-
-</details>
-
-<details>
-<summary><strong>¿Necesito OBS, una cuenta o pagar?</strong></summary>
-
-No se requiere OBS, registro ni una suscripción de TikLiveTools. El proyecto prevé la captura del overlay desde TikTok LIVE Studio.
-
-</details>
-
-<details>
-<summary><strong>¿Puedo usar mis propios GIF, videos y sonidos?</strong></summary>
-
-Sí, forma parte del alcance del programa. Consulta los formatos y límites de la versión publicada.
-
-</details>
-
-<details>
-<summary><strong>¿Cómo informo de un error?</strong></summary>
-
-Indica la versión de TikLiveTools, la versión de Windows, los pasos para reproducir el problema y el mensaje de error. No compartas contraseñas, cookies, tokens ni datos personales en informes públicos. Consulta las indicaciones de soporte de la web oficial.
-
-</details>
+[Web oficial y documentación](https://tiklivetools.ultimares.store/)
 
 ---
 
-<div align="center">
-
-[**Web oficial**](https://tiklivetools.ultimares.store/) · [**GitHub Releases**](https://github.com/Destruct0rx/TikLiveTools-Releases/releases)
-
-Proyecto independiente, no afiliado a TikTok. Este repositorio distribuye el portable; no contiene su código fuente.
-
-</div>
+Proyecto independiente, no afiliado a TikTok. Este repositorio se destina a distribuir instaladores y archivos de actualización; el código fuente del programa se mantiene separado.
