@@ -1,14 +1,13 @@
 <div align="center">
 
-<img src="assets/tiklivetools-brand.webp" alt="TikLiveTools" width="336" height="91">
-
+# LiveTools
 **Tu LIVE. Tus alertas. Tu estilo.**
 
 Aplicación de escritorio para personalizar alertas y animaciones de TikTok LIVE Studio.
 
 **Windows 10/11 x64 · Versión optimizada · Instalador · Gratuito**
 
-[Versiones oficiales](https://github.com/Destruct0rx/TikLiveTools-Releases/releases) · [Web oficial](https://tiklivetools.ultimares.store/)
+[Versiones oficiales](https://github.com/Destruct0rx/TikLiveTools-Releases/releases) · [Web oficial](https://livetools.ultimares.store/)
 
 [Funciones](#funciones) · [Primeros pasos](#primeros-pasos) · [Actualizaciones](#actualizaciones) · [Ayuda](#ayuda)
 
@@ -16,7 +15,7 @@ Aplicación de escritorio para personalizar alertas y animaciones de TikTok LIVE
 
 ## Descargas
 
-La nueva versión de TikLiveTools está orientada a una experiencia más fluida y organizada. Su distribución será mediante un **instalador para Windows x64**, que facilitará la instalación y las futuras actualizaciones. Consulta las versiones estables y sus requisitos en [Releases](https://github.com/Destruct0rx/TikLiveTools-Releases/releases). Si no hay una versión estable con instalador adjunto, todavía no hay una descarga pública estable.
+La nueva versión de LiveTools está orientada a una experiencia más fluida y organizada. Su distribución será mediante un **instalador para Windows x64**, que facilitará la instalación y las futuras actualizaciones. Consulta las versiones estables y sus requisitos en [Releases](https://github.com/Destruct0rx/TikLiveTools-Releases/releases). Si no hay una versión estable con instalador adjunto, todavía no hay una descarga pública estable.
 
 Los archivos automáticos **Source code** de GitHub no son el instalador. Descarga únicamente los archivos identificados en las notas oficiales.
 
@@ -38,14 +37,14 @@ Los eventos, roles y stickers dependen de los datos que entregue TikTok. La cone
 
 ## Primeros pasos
 
-1. Instala la versión oficial cuando esté disponible y abre TikLiveTools.
+1. Instala la versión oficial cuando esté disponible y abre LiveTools.
 2. Configura alertas o animaciones y guarda los cambios.
 3. Usa el Simulador para comprobar la reproducción privada.
 4. En **Ajustes → Overlay**, copia el enlace local y añádelo como fuente de navegador en LIVE Studio. Ajusta la fuente al lienzo vertical de 1080 × 1920.
-5. Mantén TikLiveTools abierto y comprueba imagen y audio en la vista previa de Studio antes de emitir.
+5. Mantén LiveTools abierto y comprueba imagen y audio en la vista previa de Studio antes de emitir.
 6. En Inicio, escribe el usuario de un LIVE activo y conecta para recibir los eventos disponibles.
 
-La simulación privada permanece en TikLiveTools. La fuente local de Studio debe configurarse por separado en el mismo equipo.
+La simulación privada permanece en LiveTools. La fuente local de Studio debe configurarse por separado en el mismo equipo.
 
 ## Actualizaciones
 
@@ -56,11 +55,11 @@ Los respaldos permiten conservar reglas y medios del perfil. Exporta uno antes d
 ## Ayuda
 
 - **No conecta** — Comprueba el usuario, la conexión a Internet y que el LIVE esté activo.
-- **No aparece el overlay** — Comprueba que TikLiveTools esté abierto y que Studio use el enlace local completo del mismo equipo.
-- **No se escucha** — Revisa el volumen y la salida de audio de la fuente en la vista previa de Studio. La voz de lectura local se reproduce en TikLiveTools.
+- **No aparece el overlay** — Comprueba que LiveTools esté abierto y que Studio use el enlace local completo del mismo equipo.
+- **No se escucha** — Revisa el volumen y la salida de audio de la fuente en la vista previa de Studio. La voz de lectura local se reproduce en LiveTools.
 - **Informar un error** — Indica la versión, Windows y los pasos para reproducirlo. Evita compartir contraseñas, cookies o tokens.
 
-[Web oficial y documentación](https://tiklivetools.ultimares.store/)
+[Web oficial y documentación](https://livetools.ultimares.store/)
 
 ---
 
