@@ -1,66 +1,61 @@
 <div align="center">
 
-# LiveTools
-**Tu LIVE. Tus alertas. Tu estilo.**
+![LiveTools — Tu LIVE. Tus alertas. Tu estilo.](assets/livetools-banner.svg)
 
-Aplicación de escritorio para personalizar alertas y animaciones de TikTok LIVE Studio.
+**Centro de control para transmisiones en Windows**
 
-**Windows 10/11 x64 · Versión optimizada · Instalador · Gratuito**
+[Descargar LiveTools](https://github.com/Destruct0rx/LiveTools-Releases/releases/latest) · [Web oficial](https://livetools.ultimares.store/) · [Documentación](https://livetools.ultimares.store/documentacion/)
 
-[Versiones oficiales](https://github.com/Destruct0rx/TikLiveTools-Releases/releases) · [Web oficial](https://livetools.ultimares.store/)
+**Windows 10/11 · x64 · Instalador · Gratuito**
 
 [Funciones](#funciones) · [Primeros pasos](#primeros-pasos) · [Actualizaciones](#actualizaciones) · [Ayuda](#ayuda)
 
 </div>
 
-## Descargas
+## Descargar e instalar
 
-La nueva versión de LiveTools está orientada a una experiencia más fluida y organizada. Su distribución será mediante un **instalador para Windows x64**, que facilitará la instalación y las futuras actualizaciones. Consulta las versiones estables y sus requisitos en [Releases](https://github.com/Destruct0rx/TikLiveTools-Releases/releases). Si no hay una versión estable con instalador adjunto, todavía no hay una descarga pública estable.
+1. Abre [la última versión estable](https://github.com/Destruct0rx/LiveTools-Releases/releases/latest).
+2. Descarga **LiveTools-0.0.1-win-x64.exe** para la versión 0.0.1 o el instalador indicado en la versión que elijas.
+3. Ejecuta el instalador y abre LiveTools desde el acceso creado en Windows.
 
-Los archivos automáticos **Source code** de GitHub no son el instalador. Descarga únicamente los archivos identificados en las notas oficiales.
+El archivo `manifest.json` se utiliza para verificar actualizaciones. Los archivos automáticos **Source code** de GitHub no son instaladores. El instalador puede mostrar una advertencia de Windows porque aún no tiene firma de código de Windows.
 
 ## Funciones
 
-| Área | Qué permite hacer |
+| Área | Qué puedes hacer |
 | --- | --- |
-| **Inicio** | Conectar un LIVE público por usuario, consultar la actividad recibida y copiar el enlace del overlay. |
+| **Inicio** | Conectar un LIVE público por usuario, consultar la actividad y copiar el enlace del overlay. |
 | **Alertas** | Personalizar regalos y stickers disponibles con visuales, audio, texto y voz. Configurar regalos individuales o grupos por monedas. |
 | **Animaciones** | Preparar escenas para seguidores, moderadores, suscriptores, Super Fan y sus combinaciones. |
 | **Editor** | Ajustar posición, tamaño, encuadre y fragmentos de medios en el lienzo y la línea de tiempo. |
 | **Biblioteca** | Importar y reutilizar imágenes, GIF, videos y audio. |
 | **Simulador** | Probar alertas, animaciones y lectura de comentarios de forma privada. |
 | **Overlay** | Compartir una composición vertical 9:16 mediante un enlace local para LIVE Studio. |
-| **Voz** | Elegir y probar voces en español para lectura local de comentarios. |
-| **Ajustes** | Gestionar conexión, overlay, voz, catálogo, respaldos y actualizaciones. |
+| **Voz y ajustes** | Elegir voces en español, administrar respaldos y buscar actualizaciones. |
 
-Los eventos, roles y stickers dependen de los datos que entregue TikTok. La conexión por usuario utiliza un protocolo no oficial y puede verse afectada por cambios de TikTok. Vincular la identidad de la cuenta es opcional y depende de su configuración.
+Los eventos, roles y stickers dependen de los datos disponibles en TikTok. La conexión por usuario utiliza un protocolo no oficial y puede verse afectada por cambios de TikTok. Vincular la identidad es opcional.
 
 ## Primeros pasos
 
-1. Instala la versión oficial cuando esté disponible y abre LiveTools.
-2. Configura alertas o animaciones y guarda los cambios.
-3. Usa el Simulador para comprobar la reproducción privada.
-4. En **Ajustes → Overlay**, copia el enlace local y añádelo como fuente de navegador en LIVE Studio. Ajusta la fuente al lienzo vertical de 1080 × 1920.
-5. Mantén LiveTools abierto y comprueba imagen y audio en la vista previa de Studio antes de emitir.
-6. En Inicio, escribe el usuario de un LIVE activo y conecta para recibir los eventos disponibles.
-
-La simulación privada permanece en LiveTools. La fuente local de Studio debe configurarse por separado en el mismo equipo.
+1. Instala LiveTools y configura alertas o animaciones. Guarda los cambios.
+2. Comprueba la reproducción privada en **Simulador**.
+3. Copia el enlace local del overlay y añádelo como fuente de navegador en LIVE Studio en el mismo equipo. Ajusta la fuente a 1080 × 1920.
+4. Mantén LiveTools abierto y comprueba imagen y audio en la vista previa de Studio.
+5. En **Inicio**, escribe el usuario de un LIVE activo y conecta para recibir los eventos disponibles.
 
 ## Actualizaciones
 
-En **Ajustes → General y respaldo** puedes buscar actualizaciones y decidir cuándo descargarlas e instalarlas. El cliente verifica la firma del manifiesto y la integridad del instalador. La disponibilidad depende de que exista una versión estable publicada en este repositorio.
+En **Ajustes → General y respaldo** puedes buscar actualizaciones e instalarlas. LiveTools verifica la firma del manifiesto y la integridad del instalador. Las versiones estables se publican en [Releases](https://github.com/Destruct0rx/LiveTools-Releases/releases).
 
 Los respaldos permiten conservar reglas y medios del perfil. Exporta uno antes de cambios importantes.
 
 ## Ayuda
 
-- **No conecta** — Comprueba el usuario, la conexión a Internet y que el LIVE esté activo.
-- **No aparece el overlay** — Comprueba que LiveTools esté abierto y que Studio use el enlace local completo del mismo equipo.
-- **No se escucha** — Revisa el volumen y la salida de audio de la fuente en la vista previa de Studio. La voz de lectura local se reproduce en LiveTools.
+- **No conecta** — Comprueba el usuario, Internet y que el LIVE esté activo.
+- **No aparece el overlay** — Mantén LiveTools abierto y usa el enlace local completo del mismo equipo.
+- **No se escucha** — Revisa el volumen y la salida de audio de la fuente en Studio. La voz de lectura local se reproduce en LiveTools.
 - **Informar un error** — Indica la versión, Windows y los pasos para reproducirlo. Evita compartir contraseñas, cookies o tokens.
-
-[Web oficial y documentación](https://livetools.ultimares.store/)
 
 ---
 
-Proyecto independiente, no afiliado a TikTok. Este repositorio se destina a distribuir instaladores y archivos de actualización; el código fuente del programa se mantiene separado.
+Proyecto independiente, no afiliado a TikTok. Este repositorio distribuye instaladores y archivos de actualización. El código fuente del programa se mantiene separado.
